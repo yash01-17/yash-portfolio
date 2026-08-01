@@ -16,25 +16,25 @@ const TOOLS = [
     name: "Premiere Pro",
     type: "Primary NLE",
     filter: "nle",
-    image: "/icons/premiere.svg",
+    image: "/icons/premiere.png",
   },
   {
     name: "After Effects",
     type: "Motion graphics",
     filter: "motion",
-    image: "/icons/after-effects.svg",
+    image: "/icons/after-effects.png",
   },
   {
     name: "DaVinci Resolve",
     type: "Color grading",
     filter: "color",
-    image: "/icons/resolve.svg",
+    image: "/icons/resolve.png",
   },
   {
     name: "CapCut",
     type: "Reels & shorts",
     filter: "shorts",
-    image: "/icons/capcut.svg",
+    image: "/icons/capcut.png",
   },
 ];
 
