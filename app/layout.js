@@ -13,7 +13,7 @@ export const metadata = {
       "Turning frames into feelings — Cinematic storytelling with smooth transitions and purposeful cuts.",
     type: "website",
     url: "https://yashgajare.com",
-    images: ["/Image-124.jpg"],
+    images: ["/profile.jpg"],
   },
   icons: {
     icon:

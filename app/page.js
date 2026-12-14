@@ -77,7 +77,7 @@ export default function Home() {
         <section className="hero" id="hero">
           <div className="hero-photo h0">
             <img
-              src="/Image-124.jpg"
+              src="/profile.jpg"
               alt="Yash Gajare - Video Editor"
               loading="lazy"
               onError={(e) => {

@@ -66,12 +66,17 @@ export default function Hero() {
     <section className="hero" id="hero">
       <div className="hero-photo h0">
         <Image
-          src="/Image-124.jpg"
+          src="/profile.jpg"
           alt="Yash Gajare - Video Editor"
           width={100}
           height={100}
           priority
-          style={{ objectFit: "cover", width: "100%", height: "100%" }}
+          style={{
+            objectFit: "cover",
+            objectPosition: "center 20%",
+            width: "100%",
+            height: "100%",
+          }}
         />
       </div>
       <div className="hero-eyebrow h1">Video Editor · India</div>
